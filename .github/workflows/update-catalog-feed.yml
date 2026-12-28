@@ -1,0 +1,41 @@
+name: Update Phonix Catalog Feed
+
+on:
+  schedule:
+    # Mondays at 02:00 UTC (1 hour before Hostinger cron at 03:00 UTC)
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch and verify latest phone launches
+        run: node scripts/update-catalog-feed.mjs
+
+      - name: Validate catalog_feed.json
+        run: |
+          node -e "const fs=require('fs');const j=JSON.parse(fs.readFileSync('catalog/catalog_feed.json','utf8'));if(!Array.isArray(j.models)||j.models.length<10){process.exit(1);}console.log('Validated',j.models.length,'models');"
+
+      - name: Commit updated catalog_feed.json if changed
+        run: |
+          if git diff --quiet catalog/catalog_feed.json; then
+            echo "No new models to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/catalog_feed.json
+          git commit -m "chore(catalog): weekly phone launches feed update"
+          git push
