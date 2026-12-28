@@ -1,126 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T00:00:00Z",
+  "updated_at": "2026-12-28T15:12:47.489Z",
   "models": [
-    {
-      "brand": "Xiaomi",
-      "model_name": "Xiaomi 18 Pro",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15-pro.jpg",
-      "specs": {
-        "display": "6.4-inch 120Hz Privacy OLED, 4000 nits",
-        "processor": "Snapdragon 8 Elite Extreme Gen 6 (2nm)",
-        "rear_camera": "Triple 50MP Leica OIS Camera",
-        "front_camera": "32MP Selfie Camera",
-        "battery": "6000mAh",
-        "charging": "Fast Wired & Wireless Charging",
-        "os": "Android 17 (HyperOS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["2nm Flagship Chip", "4000 nits Privacy Display", "6000mAh Battery"]
-      }
-    },
-    {
-      "brand": "Xiaomi",
-      "model_name": "Redmi Note 17 Aura Edition 5G",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-14-pro-plus-5g.jpg",
-      "specs": {
-        "display": "6.67-inch 1.5K Curved AMOLED 120Hz",
-        "processor": "Qualcomm Snapdragon 7s Series 5G",
-        "rear_camera": "50MP OIS + Ultrawide + Macro",
-        "front_camera": "20MP Selfie Camera",
-        "battery": "6200mAh",
-        "charging": "90W Fast Charging",
-        "os": "Android 17 (HyperOS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Aura Edition Design", "6200mAh Battery", "90W Fast Charge"]
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy S27 Ultra",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-ultra.jpg",
-      "specs": {
-        "display": "6.9-inch Dynamic LTPO AMOLED 2X 120Hz",
-        "processor": "Snapdragon 8 Elite Gen 6 for Galaxy",
-        "rear_camera": "200MP + 50MP + 50MP + 10MP Quad",
-        "front_camera": "12MP Dual Pixel AF",
-        "battery": "5200mAh",
-        "charging": "45W Wired, 25W Wireless",
-        "os": "Android 17 (One UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Built-in S Pen", "200MP Quad Camera", "Galaxy AI"]
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy S27+",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-plus.jpg",
-      "specs": {
-        "display": "6.7-inch Dynamic LTPO AMOLED 2X QHD+ 120Hz",
-        "processor": "Snapdragon 8 Elite Gen 6 for Galaxy",
-        "rear_camera": "50MP + 12MP + 10MP Triple (3x Optical)",
-        "front_camera": "12MP",
-        "battery": "4900mAh",
-        "charging": "45W Wired, 15W Wireless",
-        "os": "Android 17 (One UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["QHD+ AMOLED", "45W Fast Charge", "Galaxy AI"]
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy S27",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26.jpg",
-      "specs": {
-        "display": "6.2-inch Dynamic LTPO AMOLED 2X 120Hz",
-        "processor": "Snapdragon 8 Elite Gen 6 for Galaxy",
-        "rear_camera": "50MP + 12MP + 10MP Triple (3x Optical)",
-        "front_camera": "12MP",
-        "battery": "4100mAh",
-        "charging": "25W Wired, 15W Wireless",
-        "os": "Android 17 (One UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Compact Flagship", "Galaxy AI", "IP68"]
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy A18 5G",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a16-5g.jpg",
-      "specs": {
-        "display": "6.7-inch FHD+ Super AMOLED 90Hz",
-        "processor": "Octa-Core 5G Processor",
-        "rear_camera": "50MP + 5MP + 2MP Triple",
-        "front_camera": "13MP",
-        "battery": "5000mAh",
-        "charging": "25W Fast Charging",
-        "os": "Android 17 (One UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Super AMOLED", "5000mAh Battery", "6 Years OS Updates"]
-      }
-    },
-    {
-      "brand": "OnePlus",
-      "model_name": "OnePlus 16R",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13r.jpg",
-      "specs": {
-        "display": "6.78-inch LTPO AMOLED 120Hz",
-        "processor": "Snapdragon 8 Elite Series",
-        "rear_camera": "50MP OIS + 50MP Telephoto + 8MP",
-        "front_camera": "16MP",
-        "battery": "6200mAh Si/C",
-        "charging": "80W SUPERVOOC",
-        "os": "Android 17 (OxygenOS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["6200mAh Battery", "80W SUPERVOOC", "50MP Telephoto"]
-      }
-    },
     {
       "brand": "iQOO",
       "model_name": "iQOO 16",
@@ -135,7 +16,11 @@
         "charging": "120W FlashCharge",
         "os": "Android 17 (Funtouch OS)",
         "network": "5G / 4G VoLTE",
-        "highlights": ["144Hz Gaming Display", "120W FlashCharge", "6500mAh Battery"]
+        "highlights": [
+          "144Hz Gaming Display",
+          "120W FlashCharge",
+          "6500mAh Battery"
+        ]
       }
     },
     {
@@ -152,177 +37,11 @@
         "charging": "100W FlashCharge",
         "os": "Android 17 (Funtouch OS)",
         "network": "5G / 4G VoLTE",
-        "highlights": ["144Hz Display", "100W Fast Charge", "Gaming Chip"]
-      }
-    },
-    {
-      "brand": "Oppo",
-      "model_name": "Reno 17 5G",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno13-5g.jpg",
-      "specs": {
-        "display": "6.7-inch 1.5K OLED 120Hz",
-        "processor": "MediaTek Dimensity 8400 Series",
-        "rear_camera": "50MP OIS + 50MP Telephoto + 8MP",
-        "front_camera": "50MP AF",
-        "battery": "5800mAh",
-        "charging": "80W SUPERVOOC",
-        "os": "Android 17 (ColorOS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Portrait Telephoto", "50MP AF Selfie", "IP69"]
-      }
-    },
-    {
-      "brand": "Oppo",
-      "model_name": "Reno 17c 5G",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno13-5g.jpg",
-      "specs": {
-        "display": "6.67-inch FHD+ AMOLED 120Hz",
-        "processor": "MediaTek Dimensity 5G",
-        "rear_camera": "50MP OIS + 8MP",
-        "front_camera": "32MP",
-        "battery": "5500mAh",
-        "charging": "67W SUPERVOOC",
-        "os": "Android 17 (ColorOS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Slim Body", "67W SUPERVOOC", "5500mAh Battery"]
-      }
-    },
-    {
-      "brand": "Realme",
-      "model_name": "Realme 17 Ultra",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt7-pro.jpg",
-      "specs": {
-        "display": "6.82-inch 1.5K Quad-Curved OLED 120Hz",
-        "processor": "Snapdragon 8 Series",
-        "rear_camera": "50MP + 200MP Periscope + 50MP",
-        "front_camera": "32MP",
-        "battery": "6500mAh",
-        "charging": "100W SUPERVOOC",
-        "os": "Android 17 (Realme UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["200MP Periscope", "6500mAh Battery", "IP69"]
-      }
-    },
-    {
-      "brand": "Realme",
-      "model_name": "Realme 17 Pro",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-14-pro-plus.jpg",
-      "specs": {
-        "display": "6.78-inch Curved OLED 120Hz",
-        "processor": "Snapdragon 7s Series",
-        "rear_camera": "50MP OIS + 50MP Periscope + 8MP",
-        "front_camera": "32MP",
-        "battery": "6000mAh",
-        "charging": "80W SUPERVOOC",
-        "os": "Android 17 (Realme UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Periscope Zoom", "6000mAh Battery", "80W Charge"]
-      }
-    },
-    {
-      "brand": "Realme",
-      "model_name": "Realme 17",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-14-pro.jpg",
-      "specs": {
-        "display": "6.7-inch AMOLED 120Hz",
-        "processor": "MediaTek Dimensity 5G",
-        "rear_camera": "50MP OIS + 8MP",
-        "front_camera": "16MP",
-        "battery": "5800mAh",
-        "charging": "45W Fast Charge",
-        "os": "Android 17 (Realme UI)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["5800mAh Battery", "120Hz AMOLED"]
-      }
-    },
-    {
-      "brand": "Vivo",
-      "model_name": "Y700 Pro Max",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50.jpg",
-      "specs": {
-        "display": "6.78-inch 1.5K AMOLED 120Hz",
-        "processor": "MediaTek Dimensity 5G",
-        "rear_camera": "50MP OIS + 8MP",
-        "front_camera": "32MP",
-        "battery": "7000mAh",
-        "charging": "80W FlashCharge",
-        "os": "Android 17 (Funtouch OS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["7000mAh Mega Battery", "80W FlashCharge"]
-      }
-    },
-    {
-      "brand": "Vivo",
-      "model_name": "T6x",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t4-5g.jpg",
-      "specs": {
-        "display": "6.72-inch FHD+ 120Hz Display",
-        "processor": "Snapdragon 6 Series 5G",
-        "rear_camera": "50MP + 2MP",
-        "front_camera": "8MP",
-        "battery": "6000mAh",
-        "charging": "44W FlashCharge",
-        "os": "Android 17 (Funtouch OS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["6000mAh Battery", "120Hz Display"]
-      }
-    },
-    {
-      "brand": "Vivo",
-      "model_name": "Y21s",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y200-.jpg",
-      "specs": {
-        "display": "6.68-inch HD+ 90Hz Display",
-        "processor": "Octa-Core 5G Processor",
-        "rear_camera": "50MP AI Dual",
-        "front_camera": "8MP",
-        "battery": "5500mAh",
-        "charging": "18W Fast Charge",
-        "os": "Android 17 (Funtouch OS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Budget 5G", "5500mAh Battery"]
-      }
-    },
-    {
-      "brand": "Nothing",
-      "model_name": "Phone 4c",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3a.jpg",
-      "specs": {
-        "display": "6.7-inch AMOLED 120Hz",
-        "processor": "Qualcomm Snapdragon 7s Series",
-        "rear_camera": "50MP + 8MP Dual",
-        "front_camera": "32MP",
-        "battery": "5200mAh",
-        "charging": "50W Fast Charge",
-        "os": "Android 17 (Nothing OS)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Glyph Interface", "Clean Nothing OS", "50W Charge"]
-      }
-    },
-    {
-      "brand": "Motorola",
-      "model_name": "Razr Flex 27",
-      "release_year": 2027,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-50-ultra.jpg",
-      "specs": {
-        "display": "6.9-inch Foldable LTPO pOLED 165Hz",
-        "processor": "Snapdragon 8 Series",
-        "rear_camera": "50MP OIS + 50MP Telephoto",
-        "front_camera": "32MP",
-        "battery": "4300mAh",
-        "charging": "45W TurboPower, 15W Wireless",
-        "os": "Android 17",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Flip Foldable", "165Hz pOLED", "IPX8"]
+        "highlights": [
+          "144Hz Display",
+          "100W Fast Charge",
+          "Gaming Chip"
+        ]
       }
     },
     {
@@ -339,7 +58,11 @@
         "charging": "45W Fast Charge",
         "os": "Clean Android 17",
         "network": "5G / 4G VoLTE",
-        "highlights": ["Made in India", "Clean Bloat-free OS", "120Hz AMOLED"]
+        "highlights": [
+          "Made in India",
+          "Clean Bloat-free OS",
+          "120Hz AMOLED"
+        ]
       }
     },
     {
@@ -356,7 +79,381 @@
         "charging": "33W Fast Charge",
         "os": "Clean Android 17",
         "network": "5G / 4G VoLTE",
-        "highlights": ["6500mAh Mega Battery", "Made in India"]
+        "highlights": [
+          "6500mAh Mega Battery",
+          "Made in India"
+        ]
+      }
+    },
+    {
+      "brand": "Motorola",
+      "model_name": "Razr Flex 27",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/motorola-razr-50-ultra.jpg",
+      "specs": {
+        "display": "6.9-inch Foldable LTPO pOLED 165Hz",
+        "processor": "Snapdragon 8 Series",
+        "rear_camera": "50MP OIS + 50MP Telephoto",
+        "front_camera": "32MP",
+        "battery": "4300mAh",
+        "charging": "45W TurboPower, 15W Wireless",
+        "os": "Android 17",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Flip Foldable",
+          "165Hz pOLED",
+          "IPX8"
+        ]
+      }
+    },
+    {
+      "brand": "Nothing",
+      "model_name": "Phone 4c",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/nothing-phone-3a.jpg",
+      "specs": {
+        "display": "6.7-inch AMOLED 120Hz",
+        "processor": "Qualcomm Snapdragon 7s Series",
+        "rear_camera": "50MP + 8MP Dual",
+        "front_camera": "32MP",
+        "battery": "5200mAh",
+        "charging": "50W Fast Charge",
+        "os": "Android 17 (Nothing OS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Glyph Interface",
+          "Clean Nothing OS",
+          "50W Charge"
+        ]
+      }
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "OnePlus 16R",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13r.jpg",
+      "specs": {
+        "display": "6.78-inch LTPO AMOLED 120Hz",
+        "processor": "Snapdragon 8 Elite Series",
+        "rear_camera": "50MP OIS + 50MP Telephoto + 8MP",
+        "front_camera": "16MP",
+        "battery": "6200mAh Si/C",
+        "charging": "80W SUPERVOOC",
+        "os": "Android 17 (OxygenOS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "6200mAh Battery",
+          "80W SUPERVOOC",
+          "50MP Telephoto"
+        ]
+      }
+    },
+    {
+      "brand": "Oppo",
+      "model_name": "Reno 17 5G",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno13-5g.jpg",
+      "specs": {
+        "display": "6.7-inch 1.5K OLED 120Hz",
+        "processor": "MediaTek Dimensity 8400 Series",
+        "rear_camera": "50MP OIS + 50MP Telephoto + 8MP",
+        "front_camera": "50MP AF",
+        "battery": "5800mAh",
+        "charging": "80W SUPERVOOC",
+        "os": "Android 17 (ColorOS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Portrait Telephoto",
+          "50MP AF Selfie",
+          "IP69"
+        ]
+      }
+    },
+    {
+      "brand": "Oppo",
+      "model_name": "Reno 17c 5G",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oppo-reno13-5g.jpg",
+      "specs": {
+        "display": "6.67-inch FHD+ AMOLED 120Hz",
+        "processor": "MediaTek Dimensity 5G",
+        "rear_camera": "50MP OIS + 8MP",
+        "front_camera": "32MP",
+        "battery": "5500mAh",
+        "charging": "67W SUPERVOOC",
+        "os": "Android 17 (ColorOS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Slim Body",
+          "67W SUPERVOOC",
+          "5500mAh Battery"
+        ]
+      }
+    },
+    {
+      "brand": "Realme",
+      "model_name": "Realme 17",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-14-pro.jpg",
+      "specs": {
+        "display": "6.7-inch AMOLED 120Hz",
+        "processor": "MediaTek Dimensity 5G",
+        "rear_camera": "50MP OIS + 8MP",
+        "front_camera": "16MP",
+        "battery": "5800mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 17 (Realme UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "5800mAh Battery",
+          "120Hz AMOLED"
+        ]
+      }
+    },
+    {
+      "brand": "Realme",
+      "model_name": "Realme 17 Pro",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-14-pro-plus.jpg",
+      "specs": {
+        "display": "6.78-inch Curved OLED 120Hz",
+        "processor": "Snapdragon 7s Series",
+        "rear_camera": "50MP OIS + 50MP Periscope + 8MP",
+        "front_camera": "32MP",
+        "battery": "6000mAh",
+        "charging": "80W SUPERVOOC",
+        "os": "Android 17 (Realme UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Periscope Zoom",
+          "6000mAh Battery",
+          "80W Charge"
+        ]
+      }
+    },
+    {
+      "brand": "Realme",
+      "model_name": "Realme 17 Ultra",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-gt7-pro.jpg",
+      "specs": {
+        "display": "6.82-inch 1.5K Quad-Curved OLED 120Hz",
+        "processor": "Snapdragon 8 Series",
+        "rear_camera": "50MP + 200MP Periscope + 50MP",
+        "front_camera": "32MP",
+        "battery": "6500mAh",
+        "charging": "100W SUPERVOOC",
+        "os": "Android 17 (Realme UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "200MP Periscope",
+          "6500mAh Battery",
+          "IP69"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy A18 5G",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a16-5g.jpg",
+      "specs": {
+        "display": "6.7-inch FHD+ Super AMOLED 90Hz",
+        "processor": "Octa-Core 5G Processor",
+        "rear_camera": "50MP + 5MP + 2MP Triple",
+        "front_camera": "13MP",
+        "battery": "5000mAh",
+        "charging": "25W Fast Charging",
+        "os": "Android 17 (One UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Super AMOLED",
+          "5000mAh Battery",
+          "6 Years OS Updates"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy S27",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26.jpg",
+      "specs": {
+        "display": "6.2-inch Dynamic LTPO AMOLED 2X 120Hz",
+        "processor": "Snapdragon 8 Elite Gen 6 for Galaxy",
+        "rear_camera": "50MP + 12MP + 10MP Triple (3x Optical)",
+        "front_camera": "12MP",
+        "battery": "4100mAh",
+        "charging": "25W Wired, 15W Wireless",
+        "os": "Android 17 (One UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Compact Flagship",
+          "Galaxy AI",
+          "IP68"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy S27 Ultra",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-ultra.jpg",
+      "specs": {
+        "display": "6.9-inch Dynamic LTPO AMOLED 2X 120Hz",
+        "processor": "Snapdragon 8 Elite Gen 6 for Galaxy",
+        "rear_camera": "200MP + 50MP + 50MP + 10MP Quad",
+        "front_camera": "12MP Dual Pixel AF",
+        "battery": "5200mAh",
+        "charging": "45W Wired, 25W Wireless",
+        "os": "Android 17 (One UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Built-in S Pen",
+          "200MP Quad Camera",
+          "Galaxy AI"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy S27+",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-plus.jpg",
+      "specs": {
+        "display": "6.7-inch Dynamic LTPO AMOLED 2X QHD+ 120Hz",
+        "processor": "Snapdragon 8 Elite Gen 6 for Galaxy",
+        "rear_camera": "50MP + 12MP + 10MP Triple (3x Optical)",
+        "front_camera": "12MP",
+        "battery": "4900mAh",
+        "charging": "45W Wired, 15W Wireless",
+        "os": "Android 17 (One UI)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "QHD+ AMOLED",
+          "45W Fast Charge",
+          "Galaxy AI"
+        ]
+      }
+    },
+    {
+      "brand": "Vivo",
+      "model_name": "T6x",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-t4-5g.jpg",
+      "specs": {
+        "display": "6.72-inch FHD+ 120Hz Display",
+        "processor": "Snapdragon 6 Series 5G",
+        "rear_camera": "50MP + 2MP",
+        "front_camera": "8MP",
+        "battery": "6000mAh",
+        "charging": "44W FlashCharge",
+        "os": "Android 17 (Funtouch OS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "6000mAh Battery",
+          "120Hz Display"
+        ]
+      }
+    },
+    {
+      "brand": "Vivo",
+      "model_name": "Y21s",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y200-.jpg",
+      "specs": {
+        "display": "6.68-inch HD+ 90Hz Display",
+        "processor": "Octa-Core 5G Processor",
+        "rear_camera": "50MP AI Dual",
+        "front_camera": "8MP",
+        "battery": "5500mAh",
+        "charging": "18W Fast Charge",
+        "os": "Android 17 (Funtouch OS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Budget 5G",
+          "5500mAh Battery"
+        ]
+      }
+    },
+    {
+      "brand": "Vivo",
+      "model_name": "Y700 Pro Max",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50.jpg",
+      "specs": {
+        "display": "6.78-inch 1.5K AMOLED 120Hz",
+        "processor": "MediaTek Dimensity 5G",
+        "rear_camera": "50MP OIS + 8MP",
+        "front_camera": "32MP",
+        "battery": "7000mAh",
+        "charging": "80W FlashCharge",
+        "os": "Android 17 (Funtouch OS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "7000mAh Mega Battery",
+          "80W FlashCharge"
+        ]
+      }
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Redmi Note 17 Aura Edition 5G",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-14-pro-plus-5g.jpg",
+      "specs": {
+        "display": "6.67-inch 1.5K Curved AMOLED 120Hz",
+        "processor": "Qualcomm Snapdragon 7s Series 5G",
+        "rear_camera": "50MP OIS + Ultrawide + Macro",
+        "front_camera": "20MP Selfie Camera",
+        "battery": "6200mAh",
+        "charging": "90W Fast Charging",
+        "os": "Android 17 (HyperOS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Aura Edition Design",
+          "6200mAh Battery",
+          "90W Fast Charge"
+        ]
+      }
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Xiaomi 18 Pro",
+      "release_year": 2027,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-15-pro.jpg",
+      "specs": {
+        "display": "6.4-inch 120Hz Privacy OLED, 4000 nits",
+        "processor": "Snapdragon 8 Elite Extreme Gen 6 (2nm)",
+        "rear_camera": "Triple 50MP Leica OIS Camera",
+        "front_camera": "32MP Selfie Camera",
+        "battery": "6000mAh",
+        "charging": "Fast Wired & Wireless Charging",
+        "os": "Android 17 (HyperOS)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "2nm Flagship Chip",
+          "4000 nits Privacy Display",
+          "6000mAh Battery"
+        ]
+      }
+    },
+    {
+      "brand": "iQOO",
+      "model_name": "R shows up in a carrier listing w",
+      "release_year": 2026,
+      "image_url": null,
+      "specs": {
+        "network": "5G / 4G VoLTE"
+      }
+    },
+    {
+      "brand": "Nothing",
+      "model_name": "Phone (4c) is",
+      "release_year": 2026,
+      "image_url": null,
+      "specs": {
+        "network": "5G / 4G VoLTE"
       }
     },
     {
@@ -373,24 +470,38 @@
         "charging": "100W SUPERVOOC, 50W Wireless",
         "os": "Android 16 (OxygenOS 16)",
         "network": "5G / 4G VoLTE",
-        "highlights": ["6500mAh Si/C", "IP69", "Hasselblad Camera"]
+        "highlights": [
+          "6500mAh Si/C",
+          "IP69",
+          "Hasselblad Camera"
+        ]
+      }
+    },
+    {
+      "brand": "Realme",
+      "model_name": "Ultra shows up in real-life phot",
+      "release_year": 2026,
+      "image_url": null,
+      "specs": {
+        "network": "5G / 4G VoLTE"
+      }
+    },
+    {
+      "brand": "Redmi",
+      "model_name": "Turbo",
+      "release_year": 2026,
+      "image_url": null,
+      "specs": {
+        "network": "5G / 4G VoLTE"
       }
     },
     {
       "brand": "Samsung",
-      "model_name": "Galaxy S26 Ultra",
+      "model_name": "Galaxy A58 bags one more certificat",
       "release_year": 2026,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-ultra.jpg",
+      "image_url": null,
       "specs": {
-        "display": "6.9-inch Dynamic LTPO AMOLED 2X 120Hz",
-        "processor": "Snapdragon 8 Elite Gen 5 for Galaxy",
-        "rear_camera": "200MP + 50MP + 50MP + 10MP Quad",
-        "front_camera": "12MP",
-        "battery": "5000mAh",
-        "charging": "45W Wired, 25W Wireless",
-        "os": "Android 16 (One UI 8)",
-        "network": "5G / 4G VoLTE",
-        "highlights": ["Built-in S Pen", "200MP Quad Camera", "Galaxy AI"]
+        "network": "5G / 4G VoLTE"
       }
     },
     {
@@ -407,75 +518,58 @@
         "charging": "25W Wired, 15W Wireless",
         "os": "Android 16 (One UI 8)",
         "network": "5G / 4G VoLTE",
-        "highlights": ["Galaxy AI", "Compact Flagship"]
+        "highlights": [
+          "Galaxy AI",
+          "Compact Flagship"
+        ]
       }
     },
     {
-      "brand": "Apple",
-      "model_name": "iPhone 17 Pro Max",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17-pro-max.jpg",
+      "brand": "Samsung",
+      "model_name": "Galaxy S26 Ultra",
+      "release_year": 2026,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s26-ultra.jpg",
       "specs": {
-        "display": "6.9-inch LTPO Super Retina XDR OLED 120Hz",
-        "processor": "Apple A19 Pro (3nm)",
-        "rear_camera": "48MP+48MP+48MP Triple (4x Telephoto)",
-        "front_camera": "18MP Center Stage",
-        "battery": "4823mAh",
-        "charging": "40W Fast Charge, MagSafe 25W",
-        "os": "iOS 26",
-        "network": "5G",
-        "highlights": ["6.9-inch ProMotion", "Triple 48MP Cameras", "Best Battery iPhone"]
+        "display": "6.9-inch Dynamic LTPO AMOLED 2X 120Hz",
+        "processor": "Snapdragon 8 Elite Gen 5 for Galaxy",
+        "rear_camera": "200MP + 50MP + 50MP + 10MP Quad",
+        "front_camera": "12MP",
+        "battery": "5000mAh",
+        "charging": "45W Wired, 25W Wireless",
+        "os": "Android 16 (One UI 8)",
+        "network": "5G / 4G VoLTE",
+        "highlights": [
+          "Built-in S Pen",
+          "200MP Quad Camera",
+          "Galaxy AI"
+        ]
       }
     },
     {
-      "brand": "Apple",
-      "model_name": "iPhone 17 Pro",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17-pro.jpg",
+      "brand": "Samsung",
+      "model_name": "Galaxy S27 Ultra colors",
+      "release_year": 2026,
+      "image_url": null,
       "specs": {
-        "display": "6.3-inch LTPO Super Retina XDR OLED 120Hz",
-        "processor": "Apple A19 Pro (3nm)",
-        "rear_camera": "48MP+48MP+48MP Triple (4x Telephoto)",
-        "front_camera": "18MP Center Stage",
-        "battery": "3998mAh",
-        "charging": "40W Fast Charge, MagSafe 25W",
-        "os": "iOS 26",
-        "network": "5G",
-        "highlights": ["A19 Pro Vapor Chamber", "Triple 48MP Pro Camera", "ProRes RAW"]
+        "network": "5G / 4G VoLTE"
       }
     },
     {
-      "brand": "Apple",
-      "model_name": "iPhone 17 Air",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-air.jpg",
+      "brand": "Samsung",
+      "model_name": "Galaxy Z Fold8 Ultra is",
+      "release_year": 2026,
+      "image_url": null,
       "specs": {
-        "display": "6.5-inch LTPO Super Retina XDR OLED 120Hz",
-        "processor": "Apple A19 Pro",
-        "rear_camera": "48MP Fusion (OIS)",
-        "front_camera": "18MP Center Stage",
-        "battery": "3149mAh",
-        "charging": "20W Fast Charge, MagSafe 20W",
-        "os": "iOS 26",
-        "network": "5G (eSIM)",
-        "highlights": ["Ultra-Thin 5.6mm Titanium", "120Hz ProMotion", "A19 Pro"]
+        "network": "5G / 4G VoLTE"
       }
     },
     {
-      "brand": "Apple",
-      "model_name": "iPhone 17",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17.jpg",
+      "brand": "vivo",
+      "model_name": "Y700 Pro Max to",
+      "release_year": 2026,
+      "image_url": null,
       "specs": {
-        "display": "6.3-inch Super Retina XDR LTPO OLED 120Hz",
-        "processor": "Apple A19 (3nm)",
-        "rear_camera": "48MP+48MP Dual Fusion",
-        "front_camera": "18MP Center Stage",
-        "battery": "3692mAh",
-        "charging": "40W Fast Charge, MagSafe 25W",
-        "os": "iOS 26",
-        "network": "5G",
-        "highlights": ["120Hz ProMotion", "Apple A19 Chip", "Ceramic Shield 2"]
+        "network": "5G / 4G VoLTE"
       }
     },
     {
@@ -492,177 +586,95 @@
         "charging": "20W Wired, 7.5W Wireless",
         "os": "iOS 18.3",
         "network": "5G / 4G LTE",
-        "highlights": ["Apple Intelligence", "Action Button", "USB-C"]
+        "highlights": [
+          "Apple Intelligence",
+          "Action Button",
+          "USB-C"
+        ]
       }
     },
     {
       "brand": "Apple",
-      "model_name": "iPhone 16",
-      "release_year": 2024,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-16.jpg",
-      "specs": {
-        "display": "6.1-inch Super Retina XDR OLED",
-        "processor": "Apple A18",
-        "rear_camera": "48MP+12MP Dual (Fusion+Ultra Wide)",
-        "front_camera": "12MP TrueDepth",
-        "battery": "3561mAh",
-        "charging": "25W Fast Charge, MagSafe 25W",
-        "os": "iOS 18",
-        "network": "5G",
-        "highlights": ["Apple Intelligence", "Camera Control Button", "Action Button"]
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy S25 Ultra",
+      "model_name": "iPhone 17",
       "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-ultra-sm-s938.jpg",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17.jpg",
       "specs": {
-        "display": "6.9-inch Dynamic LTPO AMOLED 2X 120Hz",
-        "processor": "Snapdragon 8 Elite for Galaxy",
-        "rear_camera": "200MP+50MP+50MP+10MP Quad",
-        "front_camera": "12MP",
-        "battery": "5000mAh",
-        "charging": "45W Wired, 25W Wireless",
-        "os": "Android 15 (One UI 7)",
+        "display": "6.3-inch Super Retina XDR LTPO OLED 120Hz",
+        "processor": "Apple A19 (3nm)",
+        "rear_camera": "48MP+48MP Dual Fusion",
+        "front_camera": "18MP Center Stage",
+        "battery": "3692mAh",
+        "charging": "40W Fast Charge, MagSafe 25W",
+        "os": "iOS 26",
         "network": "5G",
-        "highlights": ["Built-in S Pen", "200MP Quad Camera", "Titanium Frame"]
+        "highlights": [
+          "120Hz ProMotion",
+          "Apple A19 Chip",
+          "Ceramic Shield 2"
+        ]
       }
     },
     {
-      "brand": "Samsung",
-      "model_name": "Galaxy S25+",
+      "brand": "Apple",
+      "model_name": "iPhone 17 Air",
       "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-plus-sm-s936.jpg",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-air.jpg",
       "specs": {
-        "display": "6.7-inch Dynamic LTPO AMOLED 2X QHD+ 120Hz",
-        "processor": "Snapdragon 8 Elite for Galaxy",
-        "rear_camera": "50MP+12MP+10MP Triple (3x Optical)",
-        "front_camera": "12MP",
-        "battery": "4900mAh",
-        "charging": "45W Wired, 15W Wireless",
-        "os": "Android 15 (One UI 7)",
-        "network": "5G",
-        "highlights": ["QHD+ AMOLED", "45W Charging", "Snapdragon 8 Elite"]
+        "display": "6.5-inch LTPO Super Retina XDR OLED 120Hz",
+        "processor": "Apple A19 Pro",
+        "rear_camera": "48MP Fusion (OIS)",
+        "front_camera": "18MP Center Stage",
+        "battery": "3149mAh",
+        "charging": "20W Fast Charge, MagSafe 20W",
+        "os": "iOS 26",
+        "network": "5G (eSIM)",
+        "highlights": [
+          "Ultra-Thin 5.6mm Titanium",
+          "120Hz ProMotion",
+          "A19 Pro"
+        ]
       }
     },
     {
-      "brand": "Samsung",
-      "model_name": "Galaxy S25",
+      "brand": "Apple",
+      "model_name": "iPhone 17 Pro",
       "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25.jpg",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17-pro.jpg",
       "specs": {
-        "display": "6.2-inch Dynamic LTPO AMOLED 2X 120Hz",
-        "processor": "Snapdragon 8 Elite for Galaxy",
-        "rear_camera": "50MP+12MP+10MP Triple (3x Optical)",
-        "front_camera": "12MP",
-        "battery": "4000mAh",
-        "charging": "25W Wired, 15W Wireless",
-        "os": "Android 15 (One UI 7)",
+        "display": "6.3-inch LTPO Super Retina XDR OLED 120Hz",
+        "processor": "Apple A19 Pro (3nm)",
+        "rear_camera": "48MP+48MP+48MP Triple (4x Telephoto)",
+        "front_camera": "18MP Center Stage",
+        "battery": "3998mAh",
+        "charging": "40W Fast Charge, MagSafe 25W",
+        "os": "iOS 26",
         "network": "5G",
-        "highlights": ["Galaxy AI", "Snapdragon 8 Elite", "Compact Flagship"]
+        "highlights": [
+          "A19 Pro Vapor Chamber",
+          "Triple 48MP Pro Camera",
+          "ProRes RAW"
+        ]
       }
     },
     {
-      "brand": "Samsung",
-      "model_name": "Galaxy A56 5G",
+      "brand": "Apple",
+      "model_name": "iPhone 17 Pro Max",
       "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a56-5g.jpg",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-17-pro-max.jpg",
       "specs": {
-        "display": "6.7-inch Super AMOLED 120Hz",
-        "processor": "Exynos 1580 (4nm)",
-        "rear_camera": "50MP (OIS)+12MP+5MP Triple",
-        "front_camera": "12MP",
-        "battery": "5000mAh",
-        "charging": "45W Fast Charge",
-        "os": "Android 15 (One UI 7)",
+        "display": "6.9-inch LTPO Super Retina XDR OLED 120Hz",
+        "processor": "Apple A19 Pro (3nm)",
+        "rear_camera": "48MP+48MP+48MP Triple (4x Telephoto)",
+        "front_camera": "18MP Center Stage",
+        "battery": "4823mAh",
+        "charging": "40W Fast Charge, MagSafe 25W",
+        "os": "iOS 26",
         "network": "5G",
-        "highlights": ["6 Years OS Updates", "Awesome Intelligence", "45W Charging"]
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy A36 5G",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a36.jpg",
-      "specs": {
-        "display": "6.7-inch Super AMOLED 120Hz",
-        "processor": "Snapdragon 6 Gen 3 (4nm)",
-        "rear_camera": "50MP (OIS)+8MP+5MP Triple",
-        "front_camera": "12MP",
-        "battery": "5000mAh",
-        "charging": "45W Fast Charge",
-        "os": "Android 15 (One UI 7)",
-        "network": "5G",
-        "highlights": ["IP67 Water Resistant", "45W Fast Charge"]
-      }
-    },
-    {
-      "brand": "OnePlus",
-      "model_name": "13",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13.jpg",
-      "specs": {
-        "display": "6.82-inch LTPO 4.1 AMOLED QHD+ 120Hz",
-        "processor": "Snapdragon 8 Elite (3nm)",
-        "rear_camera": "50MP+50MP+50MP Hasselblad Triple",
-        "front_camera": "32MP",
-        "battery": "6000mAh Si/C",
-        "charging": "100W SUPERVOOC, 50W Wireless",
-        "os": "Android 15 (OxygenOS 15)",
-        "network": "5G",
-        "highlights": ["6000mAh Silicon-Carbon", "IP68/IP69", "Hasselblad 5th Gen"]
-      }
-    },
-    {
-      "brand": "OnePlus",
-      "model_name": "13R",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13r.jpg",
-      "specs": {
-        "display": "6.78-inch LTPO 4.1 AMOLED 120Hz",
-        "processor": "Snapdragon 8 Gen 3 (4nm)",
-        "rear_camera": "50MP+50MP (2x Telephoto)+8MP",
-        "front_camera": "16MP",
-        "battery": "6000mAh",
-        "charging": "80W SUPERVOOC",
-        "os": "Android 15 (OxygenOS 15)",
-        "network": "5G",
-        "highlights": ["6000mAh Battery", "50MP Telephoto"]
-      }
-    },
-    {
-      "brand": "Vivo",
-      "model_name": "V50",
-      "release_year": 2025,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50.jpg",
-      "specs": {
-        "display": "6.77-inch Quad-Curved AMOLED 120Hz",
-        "processor": "Snapdragon 7 Gen 3 (4nm)",
-        "rear_camera": "50MP (OIS)+50MP ZEISS Dual",
-        "front_camera": "50MP ZEISS AF",
-        "battery": "6000mAh",
-        "charging": "90W FlashCharge",
-        "os": "Android 15 (Funtouch 15)",
-        "network": "5G",
-        "highlights": ["ZEISS Portrait Cameras", "6000mAh Slim Battery"]
-      }
-    },
-    {
-      "brand": "Vivo",
-      "model_name": "X200 Pro",
-      "release_year": 2024,
-      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-pro.jpg",
-      "specs": {
-        "display": "6.78-inch LTPO AMOLED 120Hz",
-        "processor": "MediaTek Dimensity 9400 (3nm)",
-        "rear_camera": "50MP+200MP ZEISS APO Telephoto+50MP",
-        "front_camera": "32MP",
-        "battery": "6000mAh",
-        "charging": "90W FlashCharge, 30W Wireless",
-        "os": "Android 15 (Funtouch 15)",
-        "network": "5G",
-        "highlights": ["200MP ZEISS APO Telephoto", "6000mAh Battery", "IP69"]
+        "highlights": [
+          "6.9-inch ProMotion",
+          "Triple 48MP Cameras",
+          "Best Battery iPhone"
+        ]
       }
     },
     {
@@ -679,7 +691,218 @@
         "charging": "50W Fast Charge",
         "os": "Android 15 (Nothing OS 3.1)",
         "network": "5G",
-        "highlights": ["Glyph Interface", "Essential Key", "50W Charge"]
+        "highlights": [
+          "Glyph Interface",
+          "Essential Key",
+          "50W Charge"
+        ]
+      }
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "13",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13.jpg",
+      "specs": {
+        "display": "6.82-inch LTPO 4.1 AMOLED QHD+ 120Hz",
+        "processor": "Snapdragon 8 Elite (3nm)",
+        "rear_camera": "50MP+50MP+50MP Hasselblad Triple",
+        "front_camera": "32MP",
+        "battery": "6000mAh Si/C",
+        "charging": "100W SUPERVOOC, 50W Wireless",
+        "os": "Android 15 (OxygenOS 15)",
+        "network": "5G",
+        "highlights": [
+          "6000mAh Silicon-Carbon",
+          "IP68/IP69",
+          "Hasselblad 5th Gen"
+        ]
+      }
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "13R",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-13r.jpg",
+      "specs": {
+        "display": "6.78-inch LTPO 4.1 AMOLED 120Hz",
+        "processor": "Snapdragon 8 Gen 3 (4nm)",
+        "rear_camera": "50MP+50MP (2x Telephoto)+8MP",
+        "front_camera": "16MP",
+        "battery": "6000mAh",
+        "charging": "80W SUPERVOOC",
+        "os": "Android 15 (OxygenOS 15)",
+        "network": "5G",
+        "highlights": [
+          "6000mAh Battery",
+          "50MP Telephoto"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy A36 5G",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a36.jpg",
+      "specs": {
+        "display": "6.7-inch Super AMOLED 120Hz",
+        "processor": "Snapdragon 6 Gen 3 (4nm)",
+        "rear_camera": "50MP (OIS)+8MP+5MP Triple",
+        "front_camera": "12MP",
+        "battery": "5000mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 15 (One UI 7)",
+        "network": "5G",
+        "highlights": [
+          "IP67 Water Resistant",
+          "45W Fast Charge"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy A56 5G",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-a56-5g.jpg",
+      "specs": {
+        "display": "6.7-inch Super AMOLED 120Hz",
+        "processor": "Exynos 1580 (4nm)",
+        "rear_camera": "50MP (OIS)+12MP+5MP Triple",
+        "front_camera": "12MP",
+        "battery": "5000mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 15 (One UI 7)",
+        "network": "5G",
+        "highlights": [
+          "6 Years OS Updates",
+          "Awesome Intelligence",
+          "45W Charging"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy S25",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25.jpg",
+      "specs": {
+        "display": "6.2-inch Dynamic LTPO AMOLED 2X 120Hz",
+        "processor": "Snapdragon 8 Elite for Galaxy",
+        "rear_camera": "50MP+12MP+10MP Triple (3x Optical)",
+        "front_camera": "12MP",
+        "battery": "4000mAh",
+        "charging": "25W Wired, 15W Wireless",
+        "os": "Android 15 (One UI 7)",
+        "network": "5G",
+        "highlights": [
+          "Galaxy AI",
+          "Snapdragon 8 Elite",
+          "Compact Flagship"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy S25 Ultra",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-ultra-sm-s938.jpg",
+      "specs": {
+        "display": "6.9-inch Dynamic LTPO AMOLED 2X 120Hz",
+        "processor": "Snapdragon 8 Elite for Galaxy",
+        "rear_camera": "200MP+50MP+50MP+10MP Quad",
+        "front_camera": "12MP",
+        "battery": "5000mAh",
+        "charging": "45W Wired, 25W Wireless",
+        "os": "Android 15 (One UI 7)",
+        "network": "5G",
+        "highlights": [
+          "Built-in S Pen",
+          "200MP Quad Camera",
+          "Titanium Frame"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy S25+",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-s25-plus-sm-s936.jpg",
+      "specs": {
+        "display": "6.7-inch Dynamic LTPO AMOLED 2X QHD+ 120Hz",
+        "processor": "Snapdragon 8 Elite for Galaxy",
+        "rear_camera": "50MP+12MP+10MP Triple (3x Optical)",
+        "front_camera": "12MP",
+        "battery": "4900mAh",
+        "charging": "45W Wired, 15W Wireless",
+        "os": "Android 15 (One UI 7)",
+        "network": "5G",
+        "highlights": [
+          "QHD+ AMOLED",
+          "45W Charging",
+          "Snapdragon 8 Elite"
+        ]
+      }
+    },
+    {
+      "brand": "Vivo",
+      "model_name": "V50",
+      "release_year": 2025,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-v50.jpg",
+      "specs": {
+        "display": "6.77-inch Quad-Curved AMOLED 120Hz",
+        "processor": "Snapdragon 7 Gen 3 (4nm)",
+        "rear_camera": "50MP (OIS)+50MP ZEISS Dual",
+        "front_camera": "50MP ZEISS AF",
+        "battery": "6000mAh",
+        "charging": "90W FlashCharge",
+        "os": "Android 15 (Funtouch 15)",
+        "network": "5G",
+        "highlights": [
+          "ZEISS Portrait Cameras",
+          "6000mAh Slim Battery"
+        ]
+      }
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPhone 16",
+      "release_year": 2024,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-16.jpg",
+      "specs": {
+        "display": "6.1-inch Super Retina XDR OLED",
+        "processor": "Apple A18",
+        "rear_camera": "48MP+12MP Dual (Fusion+Ultra Wide)",
+        "front_camera": "12MP TrueDepth",
+        "battery": "3561mAh",
+        "charging": "25W Fast Charge, MagSafe 25W",
+        "os": "iOS 18",
+        "network": "5G",
+        "highlights": [
+          "Apple Intelligence",
+          "Camera Control Button",
+          "Action Button"
+        ]
+      }
+    },
+    {
+      "brand": "Vivo",
+      "model_name": "X200 Pro",
+      "release_year": 2024,
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/vivo-x200-pro.jpg",
+      "specs": {
+        "display": "6.78-inch LTPO AMOLED 120Hz",
+        "processor": "MediaTek Dimensity 9400 (3nm)",
+        "rear_camera": "50MP+200MP ZEISS APO Telephoto+50MP",
+        "front_camera": "32MP",
+        "battery": "6000mAh",
+        "charging": "90W FlashCharge, 30W Wireless",
+        "os": "Android 15 (Funtouch 15)",
+        "network": "5G",
+        "highlights": [
+          "200MP ZEISS APO Telephoto",
+          "6000mAh Battery",
+          "IP69"
+        ]
       }
     }
   ]
