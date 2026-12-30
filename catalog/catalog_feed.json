@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:12:47.489Z",
+  "updated_at": "2026-12-30T00:00:00Z",
   "models": [
     {
       "brand": "iQOO",
@@ -20,8 +20,10 @@
           "144Hz Gaming Display",
           "120W FlashCharge",
           "6500mAh Battery"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "iQOO",
@@ -41,8 +43,10 @@
           "144Hz Display",
           "100W Fast Charge",
           "Gaming Chip"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Lava",
@@ -62,8 +66,10 @@
           "Made in India",
           "Clean Bloat-free OS",
           "120Hz AMOLED"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Lava",
@@ -82,8 +88,10 @@
         "highlights": [
           "6500mAh Mega Battery",
           "Made in India"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Motorola",
@@ -103,8 +111,10 @@
           "Flip Foldable",
           "165Hz pOLED",
           "IPX8"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Nothing",
@@ -124,8 +134,10 @@
           "Glyph Interface",
           "Clean Nothing OS",
           "50W Charge"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "OnePlus",
@@ -145,8 +157,10 @@
           "6200mAh Battery",
           "80W SUPERVOOC",
           "50MP Telephoto"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Oppo",
@@ -166,8 +180,10 @@
           "Portrait Telephoto",
           "50MP AF Selfie",
           "IP69"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Oppo",
@@ -187,8 +203,10 @@
           "Slim Body",
           "67W SUPERVOOC",
           "5500mAh Battery"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Realme",
@@ -207,8 +225,10 @@
         "highlights": [
           "5800mAh Battery",
           "120Hz AMOLED"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Realme",
@@ -228,8 +248,10 @@
           "Periscope Zoom",
           "6000mAh Battery",
           "80W Charge"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Realme",
@@ -249,8 +271,10 @@
           "200MP Periscope",
           "6500mAh Battery",
           "IP69"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -270,8 +294,10 @@
           "Super AMOLED",
           "5000mAh Battery",
           "6 Years OS Updates"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -291,8 +317,10 @@
           "Compact Flagship",
           "Galaxy AI",
           "IP68"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -312,8 +340,10 @@
           "Built-in S Pen",
           "200MP Quad Camera",
           "Galaxy AI"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -333,8 +363,10 @@
           "QHD+ AMOLED",
           "45W Fast Charge",
           "Galaxy AI"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Vivo",
@@ -353,8 +385,10 @@
         "highlights": [
           "6000mAh Battery",
           "120Hz Display"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Vivo",
@@ -373,8 +407,10 @@
         "highlights": [
           "Budget 5G",
           "5500mAh Battery"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Vivo",
@@ -393,8 +429,10 @@
         "highlights": [
           "7000mAh Mega Battery",
           "80W FlashCharge"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Xiaomi",
@@ -414,8 +452,10 @@
           "Aura Edition Design",
           "6200mAh Battery",
           "90W Fast Charge"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Xiaomi",
@@ -435,25 +475,109 @@
           "2nm Flagship Chip",
           "4000 nits Privacy Display",
           "6000mAh Battery"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPad Air 11 (2026)",
+      "release_year": 2026,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-air-11-2025.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch Liquid Retina IPS LCD",
+        "processor": "Apple M4",
+        "rear_camera": "12MP Wide",
+        "front_camera": "12MP Center Stage",
+        "battery": "All-day Li-Po (~7800mAh)",
+        "charging": "USB-C Fast Charge",
+        "os": "iPadOS 19",
+        "network": "Wi-Fi 7 / Optional 5G",
+        "highlights": [
+          "Apple M4 Chip",
+          "Apple Pencil Pro",
+          "Stereo Speakers"
         ]
       }
     },
     {
-      "brand": "iQOO",
-      "model_name": "R shows up in a carrier listing w",
+      "brand": "Lenovo",
+      "model_name": "Idea Tab Pro Gen 2",
       "release_year": 2026,
-      "image_url": null,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m11.jpg",
       "specs": {
-        "network": "5G / 4G VoLTE"
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "12.7-inch 3K LCD 144Hz",
+        "processor": "MediaTek Dimensity 8300",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "10200mAh",
+        "charging": "45W Wired",
+        "os": "Android 16",
+        "network": "Wi-Fi 6E",
+        "highlights": [
+          "144Hz 3K Display",
+          "JBL Quad Speakers",
+          "Stylus Included"
+        ]
       }
     },
     {
-      "brand": "Nothing",
-      "model_name": "Phone (4c) is",
+      "brand": "Lenovo",
+      "model_name": "Tab Plus Gen 2",
       "release_year": 2026,
-      "image_url": null,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-plus.jpg",
       "specs": {
-        "network": "5G / 4G VoLTE"
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.5-inch 2K LCD 90Hz",
+        "processor": "MediaTek Helio G99 / Dimensity",
+        "rear_camera": "8MP",
+        "front_camera": "8MP",
+        "battery": "8600mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 15",
+        "network": "Wi-Fi",
+        "highlights": [
+          "8 JBL Hi-Fi Speakers",
+          "Built-in Kickstand",
+          "Entertainment Beast"
+        ]
+      }
+    },
+    {
+      "brand": "Motorola",
+      "model_name": "Moto Pad 70 Pro",
+      "release_year": 2026,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-plus.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "12.7-inch 3K LCD 144Hz",
+        "processor": "MediaTek Dimensity 8300",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "10200mAh",
+        "charging": "45W TurboPower",
+        "os": "Android 16",
+        "network": "Wi-Fi 6E",
+        "highlights": [
+          "JBL Quad Speakers",
+          "144Hz Display",
+          "Moto Pen Pro"
+        ]
       }
     },
     {
@@ -474,34 +598,34 @@
           "6500mAh Si/C",
           "IP69",
           "Hasselblad Camera"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "OnePlus Pad 4",
+      "release_year": 2026,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-2.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "13.2-inch 3.4K LCD 144Hz",
+        "processor": "Snapdragon 8 Elite Gen 5",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "12140mAh",
+        "charging": "67W SUPERVOOC",
+        "os": "Android 16 (OxygenOS 16)",
+        "network": "Wi-Fi 7",
+        "highlights": [
+          "144Hz 3.4K Canvas",
+          "6-Speaker Audio",
+          "Stylo Support"
         ]
-      }
-    },
-    {
-      "brand": "Realme",
-      "model_name": "Ultra shows up in real-life phot",
-      "release_year": 2026,
-      "image_url": null,
-      "specs": {
-        "network": "5G / 4G VoLTE"
-      }
-    },
-    {
-      "brand": "Redmi",
-      "model_name": "Turbo",
-      "release_year": 2026,
-      "image_url": null,
-      "specs": {
-        "network": "5G / 4G VoLTE"
-      }
-    },
-    {
-      "brand": "Samsung",
-      "model_name": "Galaxy A58 bags one more certificat",
-      "release_year": 2026,
-      "image_url": null,
-      "specs": {
-        "network": "5G / 4G VoLTE"
       }
     },
     {
@@ -521,8 +645,10 @@
         "highlights": [
           "Galaxy AI",
           "Compact Flagship"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -542,34 +668,209 @@
           "Built-in S Pen",
           "200MP Quad Camera",
           "Galaxy AI"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy Tab S12 Ultra",
+      "release_year": 2026,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-ultra.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "14.6-inch Dynamic AMOLED 2X 120Hz",
+        "processor": "MediaTek Dimensity 9500+ / Flagship",
+        "rear_camera": "13MP + 8MP Dual",
+        "front_camera": "12MP + 12MP Dual",
+        "battery": "11600mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 16 (One UI 8)",
+        "network": "Wi-Fi 7 / 5G",
+        "highlights": [
+          "S Pen Included",
+          "IP68 Rated",
+          "Quad AKG Speakers"
         ]
       }
     },
     {
       "brand": "Samsung",
-      "model_name": "Galaxy S27 Ultra colors",
+      "model_name": "Galaxy Tab S12+",
       "release_year": 2026,
-      "image_url": null,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-plus.jpg",
       "specs": {
-        "network": "5G / 4G VoLTE"
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "12.4-inch Dynamic AMOLED 2X 120Hz",
+        "processor": "Flagship Tab Processor",
+        "rear_camera": "13MP + 8MP Dual",
+        "front_camera": "12MP Ultra Wide",
+        "battery": "10090mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 16 (One UI 8)",
+        "network": "Wi-Fi 7 / 5G",
+        "highlights": [
+          "S Pen Included",
+          "Galaxy AI",
+          "Quad Speakers"
+        ]
       }
     },
     {
-      "brand": "Samsung",
-      "model_name": "Galaxy Z Fold8 Ultra is",
+      "brand": "Xiaomi",
+      "model_name": "Xiaomi Pad 8",
       "release_year": 2026,
-      "image_url": null,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-pad-7.jpg",
       "specs": {
-        "network": "5G / 4G VoLTE"
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.2-inch 3.2K LCD 144Hz",
+        "processor": "Snapdragon 8s Gen 4",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "9200mAh",
+        "charging": "45W Turbo Charge",
+        "os": "Android 16 (HyperOS)",
+        "network": "Wi-Fi 7",
+        "highlights": [
+          "144Hz 3.2K Screen",
+          "Quad Dolby Speakers",
+          "Focus Pen Support"
+        ]
       }
     },
     {
-      "brand": "vivo",
-      "model_name": "Y700 Pro Max to",
-      "release_year": 2026,
-      "image_url": null,
+      "brand": "Apple",
+      "model_name": "iPad 11th Gen (A16)",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-11-2025.jpg",
       "specs": {
-        "network": "5G / 4G VoLTE"
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch Liquid Retina IPS LCD",
+        "processor": "Apple A16 Bionic",
+        "rear_camera": "12MP Wide",
+        "front_camera": "12MP Center Stage Landscape",
+        "battery": "All-day Li-Ion (~7700mAh)",
+        "charging": "USB-C 20W Fast Charge",
+        "os": "iPadOS 18",
+        "network": "Wi-Fi 6 / Optional 5G",
+        "highlights": [
+          "Apple Pencil (USB-C)",
+          "Landscape Stereo Speakers",
+          "A16 Chip"
+        ]
+      }
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPad Air 11 (2025)",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-air-11-2025.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch Liquid Retina IPS LCD",
+        "processor": "Apple M3",
+        "rear_camera": "12MP Wide",
+        "front_camera": "12MP Center Stage",
+        "battery": "All-day Li-Po (~7606mAh)",
+        "charging": "USB-C Fast Charge",
+        "os": "iPadOS 18",
+        "network": "Wi-Fi 6E / Optional 5G",
+        "highlights": [
+          "Apple M3 Chip",
+          "Apple Pencil Pro Support",
+          "Magic Keyboard Compatible"
+        ]
+      }
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPad Air 13 (2025)",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-air-13-2025.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "13-inch Liquid Retina IPS LCD",
+        "processor": "Apple M3",
+        "rear_camera": "12MP Wide",
+        "front_camera": "12MP Center Stage",
+        "battery": "All-day Li-Po (~9705mAh)",
+        "charging": "USB-C Fast Charge",
+        "os": "iPadOS 18",
+        "network": "Wi-Fi 6E / Optional 5G",
+        "highlights": [
+          "13-inch Canvas",
+          "Apple M3",
+          "Apple Pencil Pro"
+        ]
+      }
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPad Pro 11 (2025)",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-pro-11-2024.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch Ultra Retina XDR Tandem OLED 120Hz",
+        "processor": "Apple M5",
+        "rear_camera": "12MP Wide + LiDAR",
+        "front_camera": "12MP Center Stage",
+        "battery": "All-day Li-Po (~8160mAh)",
+        "charging": "USB-C Thunderbolt",
+        "os": "iPadOS 19",
+        "network": "Wi-Fi 7 / Optional 5G",
+        "highlights": [
+          "Tandem OLED 120Hz",
+          "Four-Speaker Audio",
+          "Apple Pencil Pro"
+        ]
+      }
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPad Pro 13 (2025)",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-pro-13-2024.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "13-inch Ultra Retina XDR Tandem OLED 120Hz",
+        "processor": "Apple M5",
+        "rear_camera": "12MP Wide + LiDAR",
+        "front_camera": "12MP Center Stage",
+        "battery": "All-day Li-Po (~10290mAh)",
+        "charging": "USB-C Thunderbolt",
+        "os": "iPadOS 19",
+        "network": "Wi-Fi 7 / Optional 5G",
+        "highlights": [
+          "Ultra-Thin 5.1mm",
+          "Tandem OLED",
+          "Studio Quad Speakers"
+        ]
       }
     },
     {
@@ -590,8 +891,10 @@
           "Apple Intelligence",
           "Action Button",
           "USB-C"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Apple",
@@ -611,8 +914,10 @@
           "120Hz ProMotion",
           "Apple A19 Chip",
           "Ceramic Shield 2"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Apple",
@@ -632,8 +937,10 @@
           "Ultra-Thin 5.6mm Titanium",
           "120Hz ProMotion",
           "A19 Pro"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Apple",
@@ -653,8 +960,10 @@
           "A19 Pro Vapor Chamber",
           "Triple 48MP Pro Camera",
           "ProRes RAW"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Apple",
@@ -674,6 +983,58 @@
           "6.9-inch ProMotion",
           "Triple 48MP Cameras",
           "Best Battery iPhone"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Lenovo",
+      "model_name": "Idea Tab",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m11.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch 2.5K IPS LCD 90Hz",
+        "processor": "MediaTek Dimensity 6300",
+        "rear_camera": "8MP",
+        "front_camera": "5MP",
+        "battery": "7040mAh",
+        "charging": "20W Wired",
+        "os": "Android 15",
+        "network": "Wi-Fi / Optional 5G",
+        "highlights": [
+          "Tab Pen Ready",
+          "Quad Dolby Speakers",
+          "AI Note Taking"
+        ]
+      }
+    },
+    {
+      "brand": "Motorola",
+      "model_name": "Moto Pad 60 Neo",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m11.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "11-inch 2.5K IPS LCD 90Hz",
+        "processor": "MediaTek Dimensity 6300",
+        "rear_camera": "8MP",
+        "front_camera": "5MP",
+        "battery": "7040mAh",
+        "charging": "20W Wired",
+        "os": "Android 15",
+        "network": "Wi-Fi / 5G",
+        "highlights": [
+          "Moto Pen Included",
+          "Quad Dolby Speakers",
+          "Smart Connect"
         ]
       }
     },
@@ -695,8 +1056,10 @@
           "Glyph Interface",
           "Essential Key",
           "50W Charge"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "OnePlus",
@@ -716,8 +1079,10 @@
           "6000mAh Silicon-Carbon",
           "IP68/IP69",
           "Hasselblad 5th Gen"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "OnePlus",
@@ -736,6 +1101,108 @@
         "highlights": [
           "6000mAh Battery",
           "50MP Telephoto"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "OnePlus Pad 3",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-2.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "13.2-inch 3.4K LTPS LCD 144Hz",
+        "processor": "Snapdragon 8 Elite (3nm)",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "12140mAh",
+        "charging": "80W SUPERVOOC",
+        "os": "Android 15 (OxygenOS 15)",
+        "network": "Wi-Fi 7",
+        "highlights": [
+          "Snapdragon 8 Elite",
+          "8 Speakers",
+          "Open Canvas Multitasking"
+        ]
+      }
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "OnePlus Pad Go 2",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-go.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.35-inch 2.4K ReadFit LCD 90Hz",
+        "processor": "MediaTek Dimensity 7300",
+        "rear_camera": "8MP",
+        "front_camera": "8MP",
+        "battery": "9000mAh",
+        "charging": "33W SUPERVOOC",
+        "os": "Android 15 (OxygenOS 15)",
+        "network": "Wi-Fi / Optional 5G",
+        "highlights": [
+          "7:5 ReadFit Ratio",
+          "Quad Dolby Speakers",
+          "All-day Battery"
+        ]
+      }
+    },
+    {
+      "brand": "Oppo",
+      "model_name": "Oppo Pad 5",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oppo-pad-3-pro.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "12.1-inch 3K LCD 144Hz",
+        "processor": "MediaTek Dimensity 9400",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "9510mAh",
+        "charging": "67W SUPERVOOC",
+        "os": "Android 15 (ColorOS 15)",
+        "network": "Wi-Fi 7",
+        "highlights": [
+          "67W Fast Charge",
+          "AI Office Suite",
+          "Stylus Ready"
+        ]
+      }
+    },
+    {
+      "brand": "Realme",
+      "model_name": "Realme Pad 3",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-pad-2.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "11.5-inch 2K IPS LCD 120Hz",
+        "processor": "MediaTek Dimensity 7300",
+        "rear_camera": "8MP",
+        "front_camera": "5MP",
+        "battery": "9000mAh",
+        "charging": "45W SUPERVOOC",
+        "os": "Android 15 (Realme UI)",
+        "network": "Wi-Fi / Optional 5G",
+        "highlights": [
+          "9000mAh Battery",
+          "Quad Speakers",
+          "Slim Metal Body"
         ]
       }
     },
@@ -756,8 +1223,10 @@
         "highlights": [
           "IP67 Water Resistant",
           "45W Fast Charge"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -777,8 +1246,10 @@
           "6 Years OS Updates",
           "Awesome Intelligence",
           "45W Charging"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -798,8 +1269,10 @@
           "Galaxy AI",
           "Snapdragon 8 Elite",
           "Compact Flagship"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -819,8 +1292,10 @@
           "Built-in S Pen",
           "200MP Quad Camera",
           "Titanium Frame"
-        ]
-      }
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
     },
     {
       "brand": "Samsung",
@@ -840,6 +1315,83 @@
           "QHD+ AMOLED",
           "45W Charging",
           "Snapdragon 8 Elite"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy Tab A11+ 5G",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-a9-plus.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "11-inch TFT LCD 90Hz",
+        "processor": "Dimensity 7300 / Octa-Core 5G",
+        "rear_camera": "8MP AF",
+        "front_camera": "5MP",
+        "battery": "7040mAh",
+        "charging": "25W Fast Charge",
+        "os": "Android 15 (One UI 7)",
+        "network": "Wi-Fi / 5G",
+        "highlights": [
+          "Quad Dolby Atmos Speakers",
+          "90Hz Screen",
+          "Samsung DeX"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy Tab S10 FE",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-fe.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "10.9-inch IPS LCD 90Hz",
+        "processor": "Exynos 1580 (4nm)",
+        "rear_camera": "13MP",
+        "front_camera": "12MP Ultra Wide",
+        "battery": "8000mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 15 (One UI 7)",
+        "network": "Wi-Fi 6 / Optional 5G",
+        "highlights": [
+          "S Pen Included",
+          "IP68 Water Resistant",
+          "Stereo Speakers"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy Tab S10 Lite",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s9-fe.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "10.9-inch TFT LCD 90Hz",
+        "processor": "Exynos 1380 (5nm)",
+        "rear_camera": "8MP",
+        "front_camera": "5MP",
+        "battery": "8000mAh",
+        "charging": "25W Fast Charge",
+        "os": "Android 15 (One UI 7)",
+        "network": "Wi-Fi 6 / Optional 5G",
+        "highlights": [
+          "S Pen Support",
+          "MicroSD Expansion",
+          "Dolby Atmos"
         ]
       }
     },
@@ -860,6 +1412,133 @@
         "highlights": [
           "ZEISS Portrait Cameras",
           "6000mAh Slim Battery"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Redmi Pad 2",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-pad-pro.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch 2.5K IPS LCD 90Hz",
+        "processor": "MediaTek Helio G100 Ultra",
+        "rear_camera": "8MP",
+        "front_camera": "5MP",
+        "battery": "9000mAh",
+        "charging": "18W Wired",
+        "os": "Android 15 (HyperOS 2)",
+        "network": "Wi-Fi 5 / Optional 4G",
+        "highlights": [
+          "9000mAh Battery",
+          "Quad Dolby Atmos Speakers",
+          "Budget Favorite"
+        ]
+      }
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Redmi Pad 2 Pro 5G",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-pad-pro-5g.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "12.1-inch 2.5K LCD 120Hz",
+        "processor": "Snapdragon 7s Gen 4",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "12000mAh",
+        "charging": "33W Wired",
+        "os": "Android 15 (HyperOS 2)",
+        "network": "Wi-Fi 6 / 5G",
+        "highlights": [
+          "12000mAh Battery",
+          "12.1-inch 120Hz",
+          "Smart Pen Support"
+        ]
+      }
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Xiaomi Pad 7",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-pad-7.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.2-inch 3.2K IPS LCD 144Hz",
+        "processor": "Snapdragon 7+ Gen 3 (4nm)",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "8850mAh",
+        "charging": "45W Wired",
+        "os": "Android 15 (HyperOS 2)",
+        "network": "Wi-Fi 6E",
+        "highlights": [
+          "3.2K 144Hz Display",
+          "Quad Speakers",
+          "Focus Pen Ready"
+        ]
+      }
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Xiaomi Pad 7 Pro",
+      "release_year": 2025,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-pad-7-pro.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.2-inch 3.2K IPS LCD 144Hz",
+        "processor": "Snapdragon 8s Gen 3 (4nm)",
+        "rear_camera": "50MP + 2MP",
+        "front_camera": "32MP",
+        "battery": "8850mAh",
+        "charging": "67W HyperCharge",
+        "os": "Android 15 (HyperOS 2)",
+        "network": "Wi-Fi 7",
+        "highlights": [
+          "67W Fast Charge",
+          "Workstation Mode",
+          "Dolby Vision"
+        ]
+      }
+    },
+    {
+      "brand": "Apple",
+      "model_name": "iPad mini (A17 Pro)",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/apple-ipad-mini-2024.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "8.3-inch Liquid Retina IPS LCD",
+        "processor": "Apple A17 Pro (3nm)",
+        "rear_camera": "12MP Wide",
+        "front_camera": "12MP Ultra Wide",
+        "battery": "5078mAh",
+        "charging": "USB-C 20W",
+        "os": "iPadOS 18",
+        "network": "Wi-Fi 6E / Optional 5G",
+        "highlights": [
+          "Compact 8.3-inch",
+          "Apple Intelligence",
+          "Apple Pencil Pro"
         ]
       }
     },
@@ -881,6 +1560,158 @@
           "Apple Intelligence",
           "Camera Control Button",
           "Action Button"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Honor",
+      "model_name": "Honor Pad 9",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/honor-pad-9.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "12.1-inch 2.5K IPS LCD 120Hz",
+        "processor": "Snapdragon 6 Gen 1 (4nm)",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "8300mAh",
+        "charging": "35W Fast Charge",
+        "os": "Android 13 (MagicOS 7.2)",
+        "network": "Wi-Fi",
+        "highlights": [
+          "8 Surround Speakers",
+          "12.1-inch 120Hz",
+          "Full Metal Body"
+        ]
+      }
+    },
+    {
+      "brand": "Lenovo",
+      "model_name": "Tab M11",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m11.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11-inch FHD+ IPS LCD 90Hz",
+        "processor": "MediaTek Helio G88",
+        "rear_camera": "8MP / 13MP",
+        "front_camera": "8MP",
+        "battery": "7040mAh",
+        "charging": "15W Wired",
+        "os": "Android 13",
+        "network": "Wi-Fi / Optional 4G",
+        "highlights": [
+          "Lenovo Tab Pen",
+          "Quad Dolby Atmos",
+          "IP52"
+        ]
+      }
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "OnePlus Pad 2",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-2.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "12.1-inch 3K IPS LCD 144Hz",
+        "processor": "Snapdragon 8 Gen 3 (4nm)",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "9510mAh",
+        "charging": "67W SUPERVOOC",
+        "os": "Android 14 (OxygenOS 14)",
+        "network": "Wi-Fi 7",
+        "highlights": [
+          "6 Speakers",
+          "67W Fast Charge",
+          "Stylo 2 Ready"
+        ]
+      }
+    },
+    {
+      "brand": "Poco",
+      "model_name": "Poco Pad 5G",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-poco-pad.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "12.1-inch 2.5K LCD 120Hz",
+        "processor": "Snapdragon 7s Gen 2 (4nm)",
+        "rear_camera": "8MP",
+        "front_camera": "8MP",
+        "battery": "10000mAh",
+        "charging": "33W Wired",
+        "os": "Android 14 (HyperOS)",
+        "network": "Wi-Fi 6 / 5G",
+        "highlights": [
+          "12.1-inch 120Hz",
+          "10000mAh Battery",
+          "Quad Speakers"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy Tab A9+",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-a9-plus.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "11-inch TFT LCD 90Hz",
+        "processor": "Snapdragon 695 5G",
+        "rear_camera": "8MP AF",
+        "front_camera": "5MP",
+        "battery": "7040mAh",
+        "charging": "15W Wired",
+        "os": "Android 14 (One UI 6)",
+        "network": "Wi-Fi / 5G",
+        "highlights": [
+          "Quad Speakers",
+          "90Hz Smooth Display",
+          "Value Tablet"
+        ]
+      }
+    },
+    {
+      "brand": "Samsung",
+      "model_name": "Galaxy Tab S10 Ultra",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/samsung-galaxy-tab-s10-ultra.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "14.6-inch Dynamic AMOLED 2X 120Hz",
+        "processor": "MediaTek Dimensity 9300+",
+        "rear_camera": "13MP + 8MP Dual",
+        "front_camera": "12MP + 12MP Dual",
+        "battery": "11200mAh",
+        "charging": "45W Fast Charge",
+        "os": "Android 14 (One UI 6.1)",
+        "network": "Wi-Fi 7 / 5G",
+        "highlights": [
+          "S Pen in Box",
+          "Anti-Reflective Screen",
+          "IP68"
         ]
       }
     },
@@ -902,6 +1733,108 @@
           "200MP ZEISS APO Telephoto",
           "6000mAh Battery",
           "IP69"
+        ],
+        "device_type": "MOBILE"
+      },
+      "device_type": "MOBILE"
+    },
+    {
+      "brand": "Xiaomi",
+      "model_name": "Redmi Pad Pro 5G",
+      "release_year": 2024,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-pad-pro-5g.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "12.1-inch 2.5K LCD 120Hz",
+        "processor": "Snapdragon 7s Gen 2 (4nm)",
+        "rear_camera": "8MP",
+        "front_camera": "8MP",
+        "battery": "10000mAh",
+        "charging": "33W Wired",
+        "os": "Android 14 (HyperOS)",
+        "network": "Wi-Fi 6 / 5G",
+        "highlights": [
+          "10000mAh Battery",
+          "Quad Speakers",
+          "Dolby Vision"
+        ]
+      }
+    },
+    {
+      "brand": "Lenovo",
+      "model_name": "Tab M10 5G",
+      "release_year": 2023,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi + 5G",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/lenovo-tab-m10-5g.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi + 5G",
+        "display": "10.61-inch 2K IPS LCD",
+        "processor": "Snapdragon 695 5G",
+        "rear_camera": "13MP",
+        "front_camera": "8MP",
+        "battery": "7700mAh",
+        "charging": "20W Wired",
+        "os": "Android 13",
+        "network": "Wi-Fi / 5G",
+        "highlights": [
+          "5G SIM Calling",
+          "7700mAh Battery",
+          "Dolby Atmos"
+        ]
+      }
+    },
+    {
+      "brand": "OnePlus",
+      "model_name": "OnePlus Pad Go",
+      "release_year": 2023,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/oneplus-pad-go.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.35-inch 2.4K LCD 90Hz",
+        "processor": "MediaTek Helio G99",
+        "rear_camera": "8MP",
+        "front_camera": "8MP",
+        "battery": "8000mAh",
+        "charging": "33W SUPERVOOC",
+        "os": "Android 13 (OxygenOS)",
+        "network": "Wi-Fi / Optional 4G",
+        "highlights": [
+          "Quad Dolby Atmos",
+          "Eye Comfort Display",
+          "8000mAh"
+        ]
+      }
+    },
+    {
+      "brand": "Realme",
+      "model_name": "Realme Pad 2",
+      "release_year": 2023,
+      "device_type": "TAB",
+      "connectivity": "Wi-Fi",
+      "image_url": "https://fdn2.gsmarena.com/vv/bigpic/realme-pad-2.jpg",
+      "specs": {
+        "device_type": "TAB",
+        "connectivity": "Wi-Fi",
+        "display": "11.5-inch 2K IPS LCD 120Hz",
+        "processor": "MediaTek Helio G99",
+        "rear_camera": "8MP",
+        "front_camera": "5MP",
+        "battery": "8360mAh",
+        "charging": "33W SUPERVOOC",
+        "os": "Android 13 (Realme UI)",
+        "network": "Wi-Fi / Optional 4G",
+        "highlights": [
+          "120Hz 2K Screen",
+          "Quad Dolby Speakers",
+          "33W Charge"
         ]
       }
     }
