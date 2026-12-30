@@ -25,7 +25,13 @@ const KNOWN_BRANDS = [
   'Tecno',
   'Infinix',
   'Lava',
+  'Lenovo',
+  'Honor',
 ];
+
+function detectDeviceType(model) {
+  return /\b(ipad|galaxy\s+tab|tab\s|pad\s|matepad|surface)\b/i.test(String(model || '')) ? 'TAB' : 'MOBILE';
+}
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
@@ -40,8 +46,13 @@ function slugify(s) {
 
 function buildCandidates(brand, model) {
   const b = String(brand || '').toLowerCase().trim();
+  const cleaned = String(model || '')
+    .replace(/\b(wi-?fi|cellular|lte|5g|inch|in)\b/gi, ' ')
+    .replace(/\(202[3-9]\)/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
   const s1 = slugify(model);
-  const s2 = slugify(String(model || '').replace(/\s*5g$/i, ''));
+  const s2 = slugify(cleaned);
   const urls = [];
   for (const s of new Set([s1, s2].filter(Boolean))) {
     const pref = s.startsWith(`${b}-`) || s === b ? s : `${b}-${s}`;
@@ -49,6 +60,8 @@ function buildCandidates(brand, model) {
       urls.push(`https://fdn2.gsmarena.com/vv/bigpic/xiaomi-${s}.jpg`);
     } else if (b === 'iqoo') {
       urls.push(`https://fdn2.gsmarena.com/vv/bigpic/vivo-${pref}.jpg`);
+    } else if (b === 'motorola' && s.startsWith('moto-')) {
+      urls.push(`https://fdn2.gsmarena.com/vv/bigpic/motorola-${s}.jpg`);
     }
     urls.push(`https://fdn2.gsmarena.com/vv/bigpic/${pref}.jpg`);
     urls.push(`https://fdn2.gsmarena.com/vv/bigpic/${pref}-5g.jpg`);
@@ -165,13 +178,16 @@ async function main() {
     if (byKey.has(key)) continue;
 
     const imageUrl = await findVerifiedImage(entry.brand, entry.model_name, entry.suggested_image);
+    const deviceType = detectDeviceType(`${entry.brand} ${entry.model_name}`);
     byKey.set(key, {
       brand: entry.brand,
       model_name: entry.model_name,
       release_year: entry.release_year,
+      device_type: deviceType,
       image_url: imageUrl,
       specs: {
-        network: '5G / 4G VoLTE',
+        device_type: deviceType,
+        network: deviceType === 'TAB' ? 'Wi-Fi / Optional 5G' : '5G / 4G VoLTE',
       },
     });
     added++;
