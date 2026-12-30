@@ -30,7 +30,7 @@ const KNOWN_BRANDS = [
 ];
 
 function detectDeviceType(model) {
-  return /\b(ipad|galaxy\s+tab|tab\s|pad\s|matepad|surface)\b/i.test(String(model || '')) ? 'TAB' : 'MOBILE';
+  return /\b(ipad|tab|pad|matepad|surface)\b/i.test(String(model || '')) ? 'TAB' : 'MOBILE';
 }
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -130,6 +130,12 @@ async function fetchRssLaunches() {
       const titleMatch = block.match(/<title>([\s\S]*?)<\/title>/i);
       if (!titleMatch) continue;
       const title = decodeXml(titleMatch[1]);
+      if (!/\b(announced|official|launched|launches|unveiled|debuts|arrives|introduces)\b/i.test(title)) {
+        continue;
+      }
+      if (/\b(review|vs\.?|comparison|deal|discount|sale|rumor|leak|spotted|tipped|update)\b/i.test(title)) {
+        continue;
+      }
       const bm = title.match(brandPattern);
       if (!bm) continue;
       let brand = bm[1].trim();
